@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-charcoal: #2C2C2C;
+    --color-rosegold: #B76E79;
+    --color-cream: #F5F1ED;
+    --color-gold: #D4AF37;
+  }
+
+  body {
+    @apply bg-white text-charcoal;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-rosegold hover:bg-rosegold-dark text-white font-medium px-6 py-3 rounded transition-colors duration-200;
+  }
+
+  .btn-secondary {
+    @apply bg-charcoal hover:bg-charcoal-light text-white font-medium px-6 py-3 rounded transition-colors duration-200;
+  }
+
+  .btn-ghost {
+    @apply border-2 border-charcoal hover:bg-charcoal hover:text-white font-medium px-6 py-3 rounded transition-all duration-200;
+  }
+}
